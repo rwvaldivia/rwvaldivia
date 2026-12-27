@@ -1,5 +1,5 @@
 <h1 align="center">Richard William Valdivia</h1>
-<p align="center"><b>Java and PHP Back-End Developer · IT Analyst at UNIFESP · Doctoral student in AI</b><br/>São Paulo, Brazil</p>
+<p align="center"><b>Java and PHP Back-End Developer · IT Analyst</b><br/>São Paulo, Brazil</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/richardvaldivia/"><img src="https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
@@ -17,7 +17,7 @@
 
 I am an IT Analyst at the Federal University of São Paulo (UNIFESP), working on software development and research in scientometrics and bibliometrics since 2010. Before that, I built corporate, high-performance and e-commerce systems at IBM, Cetelem (BNP Paribas) and Itaú. I am a **Java Certified Programmer** with more than 15 years of programming experience, including the design of large, high-performance systems.
 
-- 🔬 Currently studying for a Professional Doctorate in Technological Innovation at UNIFESP (not yet completed), researching **Artificial Intelligence**: embedding models and structural segmentation in Retrieval-Augmented Generation (RAG) pipelines for Brazilian Portuguese scientific articles
+- 🔬 Currently pursuing Professional Doctorate in Technological Innovation at UNIFESP (not yet completed), researching **Artificial Intelligence**: embedding models and structural segmentation in Retrieval-Augmented Generation (RAG) pipelines for Brazilian Portuguese scientific articles
 - 🤝 Visiting researcher at IBICT (Brazilian Institute of Information in Science and Technology)
 - 🧠 Interests: AI, information visualization and image processing, including applications in health
 - 🎹 I also hold a degree in Music
@@ -39,7 +39,7 @@ I am an IT Analyst at the Federal University of São Paulo (UNIFESP), working on
 
 ## Education
 
-- **Professional Doctorate in Technological Innovation**, UNIFESP (since 2025, currently studying, not yet completed)
+- **Professional Doctorate in Technological Innovation**, UNIFESP (since 2025)
 - **Professional Master's in Technology, Management and Eye Health**, UNIFESP (2018–2019)
 - **Specialization in Systems Engineering**, ESAB (2010–2011)
 - **BSc in Computer Science**, Centro Universitário Senac (1999–2004)
@@ -54,4 +54,3 @@ I am an IT Analyst at the Federal University of São Paulo (UNIFESP), working on
 
 📄 Full list on my [Lattes CV](https://busca-cv-lattes.cnpq.br/curriculo/5686723676379001).
 
-**Languages:** Portuguese · English · Spanish (reading and listening)
